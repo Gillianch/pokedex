@@ -52,13 +52,12 @@ def pokemontypes():
     yay = False
 
     for pokemon in data:
-        if better_chosentype == pokemon["type"]:
+        if better_chosentype in pokemon["type"]:
             print(pokemon["name"]["english"])
             yay = True
-            break
 
     if yay == False:
-            print("No data values matched the chosen type")
+        print("No data values matched the chosen type")
 
 pokemontypes()
 
