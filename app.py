@@ -44,7 +44,7 @@ printnames()
 
 
 
-
+""" 
 def pokemontypes():
     print("type a pokemon type")
     chosentype = str(input())
@@ -60,6 +60,21 @@ def pokemontypes():
         print("No data values matched the chosen type")
 
 pokemontypes()
+ """
+
+
+
+
+
+
+def searchpokemon():
+    print("search for a pokemon")
+    search = str(input())
+    nay = False
+    better_list = list(search)
+    print(better_list)
+
+    for pokemon in data:
 
 
 
@@ -75,27 +90,16 @@ pokemontypes()
 
 
 
+# users = [
+
+# {"name": "Alice", "role" : "admin"},
+# {"name": "Bob", "role": "admin"},
+# ]
 
 
-
-
-
-
-
-
-
-
-""" 
-
-users = [
-    {"name": "Alice", "role" : "admin"},
-    {"name": "Bob", "role": "admin"},
-]
-
-
-for user in users:
-    try:
-        if user["role"] == "admin":
-            print(user)
-    except KeyError:
-        continue """
+# for user in users:
+#     try:
+#         if user["role"] == "admin":
+#             print(user)
+#     except KeyError:
+        continue
