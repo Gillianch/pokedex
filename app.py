@@ -72,7 +72,20 @@ def searchpokemon():
     search = str(input())
     nay = False
     better_list = list(search)
-    print(better_list)
+
+    for pokemon in pokedex:
+        for letter in pokemon:
+            better_pokemon = pokemon.lower
+            evenbetter_pokemon = list(better_pokemon["name"]["english"])
+            if better_list[letter] == evenbetter_pokemon[letter]:
+                print(pokemon["name"]["english"])
+                nay = True
+        if nay == False:
+            print("No pokemon could be found")
+
+
+#        iterate through every pokemon and see if these letters are in each pokemon
+ #       if one letter isnt there move on to the next one
 
 searchpokemon()
 
