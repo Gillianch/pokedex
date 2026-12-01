@@ -74,9 +74,7 @@ def searchpokemon():
     better_list = list(search)
     print(better_list)
 
-    for pokemon in data:
-
-
+searchpokemon()
 
 
 
@@ -102,4 +100,3 @@ def searchpokemon():
 #         if user["role"] == "admin":
 #             print(user)
 #     except KeyError:
-        continue
