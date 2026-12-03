@@ -70,34 +70,19 @@ pokemontypes()
 def searchpokemon():
     print("search for a pokemon")
     search = str(input())
+    better_search = search.capitalize()
+
     nay = False
-    better_search = list(search)
-    print(better_search)
-
-
-
-
-
-
-
 
 
 
     for pokemon in data:
-        print(pokemon)
-        better_pokemon = pokemon.lower
-        print(better_pokemon)
-        for letter in pokemon:
-            evenbetter_pokemon = list(better_pokemon["name"]["english"])
-            if better_search[letter] == evenbetter_pokemon[letter]:
+            if better_search in pokemon["name"]["english"]:
                 print(pokemon["name"]["english"])
                 nay = True
-        if nay == False:
-            print("No pokemon could be found")
+    if nay == False:
+        print("No pokemon could be found")
 
- 
-#        iterate through every pokemon and see if these letters are in each pokemon
-#       if one letter isnt there move on to the next one
 
 searchpokemon()
 
