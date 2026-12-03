@@ -66,56 +66,38 @@ pokemontypes()
 
 
 
-
+""" 
 def searchpokemon():
     print("search for a pokemon")
-<<<<<<< HEAD
-    search = str(input()).lower()
-=======
     search = str(input())
-    better_search = search.capitalize()
-
->>>>>>> 74182ad3685004a860d4816d950bf142937501a3
     nay = False
 
 
 
     for pokemon in data:
-<<<<<<< HEAD
-        pokemon["name"]["english"].lower()
-        for letter in pokemon:
-            if search in pokemon["name"]["english"]:
-=======
-            if better_search in pokemon["name"]["english"]:
->>>>>>> 74182ad3685004a860d4816d950bf142937501a3
-                print(pokemon["name"]["english"])
-                nay = True
+        if search in pokemon["name"]["english"]:
+            print(pokemon["name"]["english"])
+            nay = True
     if nay == False:
         print("No pokemon could be found")
 
-
-searchpokemon()
-
-
+ 
+searchpokemon() """
 
 
 
+moves = open("./moves.json", encoding="utf8")
+movesdata = json.load(moves)
 
+print(moves["ename"])
 
+def find_moves():
+    print("Which pokemon would you like to see the moves of")
+    chosenpokemon = str(input()).capitalize()
+    for pokemon in data:
+        if chosenpokemon == pokemon["name"]["english"]:
+            for moves in movesdata:
+                if pokemon["type"] == moves["type"]:
+                    print(moves["ename"])
 
-
-
-
-
-# users = [
-
-# {"name": "Alice", "role" : "admin"},
-# {"name": "Bob", "role": "admin"},
-# ]
-
-
-# for user in users:
-#     try:
-#         if user["role"] == "admin":
-#             print(user)
-#     except KeyError:
+find_moves()
