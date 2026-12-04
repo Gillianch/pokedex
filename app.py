@@ -89,15 +89,17 @@ searchpokemon() """
 moves = open("./moves.json", encoding="utf8")
 movesdata = json.load(moves)
 
-print(moves["ename"])
+
 
 def find_moves():
     print("Which pokemon would you like to see the moves of")
     chosenpokemon = str(input()).capitalize()
     for pokemon in data:
         if chosenpokemon == pokemon["name"]["english"]:
-            for moves in movesdata:
-                if pokemon["type"] == moves["type"]:
-                    print(moves["ename"])
-
+            poketype = pokemon["type"]
+            print(pokemon["type"])
+            print(poketype)
+    for moves in movesdata:
+        if poketype == moves["type"]:
+            print(moves["ename"])
 find_moves()
